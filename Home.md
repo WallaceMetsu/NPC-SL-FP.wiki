@@ -1,4 +1,4 @@
-prontera,155,180,5	script	FL & SL	100,{
+`prontera,155,180,5	script	FL & SL	100,{
 set .@n$,"^0000FF[ FP & SL ]^000000";
 set .@time, 300000; // the buff last 5 minutes
 mes .@n$;
@@ -42,4 +42,4 @@ close;
 mes .@n$;
 mes
 close;
-}
+}`
